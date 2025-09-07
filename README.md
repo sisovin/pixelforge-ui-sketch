@@ -1,73 +1,143 @@
-# Welcome to your Lovable project
+# PixelForge UI Sketch
 
-## Project info
+PixelForge UI Sketch is a modern, modular React application template designed for fast prototyping and beautiful UI development. Built with Vite, TypeScript, Tailwind CSS, and shadcn-ui, it provides a seamless developer experience and smooth integration with [Lovable](https://lovable.dev/projects/5662dcfb-c631-4368-9e96-9b14d7d99508) for prompt-based editing, deployment, and collaboration.
 
-**URL**: https://lovable.dev/projects/5662dcfb-c631-4368-9e96-9b14d7d99508
+---
 
-## How can I edit this code?
+## Table of Contents
 
-There are several ways of editing your application.
+- [Project Overview](#project-overview)
+- [Features](#features)
+- [Tech Stack](#tech-stack)
+- [Getting Started](#getting-started)
+- [Editing the Code](#editing-the-code)
+- [Deployment](#deployment)
+- [Custom Domain Setup](#custom-domain-setup)
+- [Contributing](#contributing)
+- [License](#license)
 
-**Use Lovable**
+---
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/5662dcfb-c631-4368-9e96-9b14d7d99508) and start prompting.
+## Project Overview
 
-Changes made via Lovable will be committed automatically to this repo.
+PixelForge UI Sketch is optimized for rapid UI iteration and flexible code editing. Whether you prefer visual prompting in Lovable or manual development in your IDE, this project supports both workflows with automatic syncing and instant preview.
 
-**Use your preferred IDE**
+- **Live Project:** [Lovable PixelForge UI Sketch](https://lovable.dev/projects/5662dcfb-c631-4368-9e96-9b14d7d99508)
+- **Repository:** [GitHub repo](https://github.com/sisovin/pixelforge-ui-sketch)
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+---
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+## Features
 
-Follow these steps:
+- ⚡️ **Vite-powered**: Fast hot reloads and build times
+- 📦 **TypeScript**: Type-safe development experience
+- 🎨 **Tailwind CSS**: Utility-first styling
+- 🦄 **shadcn-ui**: Beautiful, customizable UI components
+- 🚀 **Lovable integration**: Prompt-to-code workflow, auto-committing changes
+- 🌐 **Custom domain support**: Easily connect your own domain
+- 💻 **GitHub Codespaces ready**: Cloud development environment
+
+---
+
+## Tech Stack
+
+- [Vite](https://vitejs.dev/) – Next-generation frontend tooling
+- [React](https://react.dev/) – Component-based UI library
+- [TypeScript](https://www.typescriptlang.org/) – Typed JavaScript
+- [Tailwind CSS](https://tailwindcss.com/) – Utility-first CSS framework
+- [shadcn-ui](https://ui.shadcn.com/) – Headless UI components
+
+---
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js & npm (Recommended install via [nvm](https://github.com/nvm-sh/nvm#installing-and-updating))
+
+### Clone & Setup
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
+# Clone the repository
 git clone <YOUR_GIT_URL>
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+# Navigate to the project directory
+cd pixelforge-ui-sketch
 
-# Step 3: Install the necessary dependencies.
-npm i
+# Install dependencies
+npm install
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# Start the development server
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+Open [http://localhost:5173](http://localhost:5173) in your browser to view the app.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+---
 
-**Use GitHub Codespaces**
+## Editing the Code
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+### 1. Using [Lovable](https://lovable.dev/projects/5662dcfb-c631-4368-9e96-9b14d7d99508)
 
-## What technologies are used for this project?
+- Visit your Lovable project and start prompting.
+- All changes made via Lovable are auto-committed to this repo.
 
-This project is built with:
+### 2. Using Your IDE
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+- Clone and edit locally as described above.
+- Push your changes to GitHub; Lovable will reflect updates automatically.
 
-## How can I deploy this project?
+### 3. Direct GitHub Edits
 
-Simply open [Lovable](https://lovable.dev/projects/5662dcfb-c631-4368-9e96-9b14d7d99508) and click on Share -> Publish.
+- Browse to the file you wish to edit in GitHub.
+- Click the "Edit" (pencil icon) and commit your changes.
 
-## Can I connect a custom domain to my Lovable project?
+### 4. Using GitHub Codespaces
 
-Yes, you can!
+- Click the "Code" button and open a new Codespace.
+- Edit and commit directly within the Codespace environment.
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+---
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+## Deployment
+
+Deploy your changes in seconds:
+
+- Open Lovable and click **Share → Publish**.
+- Your app will be instantly deployed.
+
+---
+
+## Custom Domain Setup
+
+You can connect a custom domain:
+
+1. Go to **Project > Settings > Domains** in Lovable.
+2. Click **Connect Domain**.
+3. [Follow the setup guide](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide).
+
+---
+
+## Contributing
+
+Contributions are welcome! Please fork the repository and submit a pull request with your changes. For issues, use the GitHub issue tracker.
+
+---
+
+## License
+
+Distributed under the MIT License. See [LICENSE](LICENSE) for details.
+
+---
+
+## Support & Resources
+
+- [Lovable Docs](https://docs.lovable.dev/)
+- [Vite Docs](https://vitejs.dev/guide/)
+- [React Docs](https://react.dev/)
+- [Tailwind Docs](https://tailwindcss.com/docs)
+- [shadcn-ui Docs](https://ui.shadcn.com/docs)
+
+---
+
+_This project is built for rapid UI prototyping and experimentation. For feedback, issues, or collaboration, please open a GitHub issue or reach out via Lovable!_
